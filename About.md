@@ -1,0 +1,1 @@
+BareSurf aims to have .Net made applications for people to browse simply and plainly. It started with a WPF project that builds a browser.
