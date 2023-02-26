@@ -1,1 +1,1 @@
-Welcome to the BareSurf wiki!
+BareSurf is made with .Net. It uses Cef library for the Chromium engine component
